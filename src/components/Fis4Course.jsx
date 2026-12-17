@@ -428,24 +428,90 @@ const Fis4Course = () => {
             <li>Provas e suas soluções</li>
             <ul>
               <li>
-                Prova 01 - 2024.2
+                Prova 1 - 2026.2
+                <a
+                  href="https://drive.google.com/file/d/128M_lvOB9MocYee3gMLY8v4OeV--b76s/view"
+                  target="_blank"
+                  type="application/pdf"
+                >
+                {" "}(pdf)
+                </a>
+              </li>
+
+              <li>
+                Prova 2 - 2026.2
+                <a
+                  href="https://drive.google.com/file/d/1ERd0FxSGEsZPmUzYTzFNYPEUs_pqX63p/view"
+                  target="_blank"
+                  type="application/pdf"
+                >
+                {" "}(pdf)
+                </a>
+              </li>
+
+              <li>
+                Prova 3 - 2026.2
+                <a
+                  href="https://drive.google.com/file/d/1uu6xPRqsywL0CfzHYeeMLfZn4RQDKXg2/view"
+                  target="_blank"
+                  type="application/pdf"
+                >
+                {" "}(pdf)
+                </a>
+              </li>
+
+              <li>
+                Segunda Chamada - 2026.2
+                <a
+                  href="https://drive.google.com/file/d/17bJzCv-HBx4D4edhBDKW2GsjBFZ8ZYar/view"
+                  target="_blank"
+                  type="application/pdf"
+                >
+                {" "}(pdf)
+                </a>
+              </li>
+
+              <li>
+                Prova Final - 2026.2
+                <a
+                  href="https://drive.google.com/file/d/1vd2pc8WGazYIWp9eEin_aVZ1_izbG8el/view"
+                  target="_blank"
+                  type="application/pdf"
+                >
+                {" "}(pdf)
+                </a>
+              </li>
+
+              <li>
+                APS Gabarito - 2026.2
+                <a
+                  href="https://drive.google.com/file/d/1tUEQHpPZmW1UUfxoeuC2D3cy6ugCgXO2/view"
+                  target="_blank"
+                  type="application/pdf"
+                >
+                {" "}(pdf)
+                </a>
+              </li>
+
+              <li>
+                Prova 1 - 2024.2
                 <a
                   href="https://drive.google.com/file/d/1B8ni4YcfvqAtwC_n8dCPp_yd-H8VUtXQ/view"
                   target="_blank"
                   type="application/pdf"
                 >
-                  (pdf)
+                {" "}(pdf)
                 </a>
               </li>
 
               <li>
-                Prova 02 - 2024.2
+                Prova 2 - 2024.2
                 <a
                   href="https://drive.google.com/file/d/1BrbTfKAypYTIqVAKF0Vo0XiHAkxh_6Zi/view"
                   target="_blank"
                   type="application/pdf"
                 >
-                  (pdf)
+                {" "}(pdf)
                 </a>
               </li>
 
@@ -456,7 +522,7 @@ const Fis4Course = () => {
                   target="_blank"
                   type="application/pdf"
                 >
-                  (pdf)
+                {" "}(pdf)
                 </a>
               </li>
 
@@ -467,7 +533,7 @@ const Fis4Course = () => {
                   target="_blank"
                   type="application/pdf"
                 >
-                  (pdf)
+                {" "}(pdf)
                 </a>
               </li>
             </ul>
